@@ -19,7 +19,7 @@ from above. Both platforms were RTK-enabled and covered every route twice,
 capturing the same scenes under different lighting. Each of the 8,287 ground
 images is paired with a 4 by 4 m drone image cropped from a 1.30 cm per pixel
 orthomosaic at the robot's position. A botanist labeled every ground image for
-eight target species, four natives and four invasive weeds. We established
+eight target species, four natives and four exotic weeds. We established
 baseline classifier performance with DINOv3 vision encoders, achieving a macro
 average precision on the test split of 0.809 (ground), 0.373 (drone), and 0.815
 (fusion, a weighted average of both predictions). We hope that others may use
