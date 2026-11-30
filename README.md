@@ -50,7 +50,7 @@ ds = load_dataset("mpg-ranch/multimodal-survey")
 |---|---|
 | Ground images | 8,287, each 1280 by 720 pixels |
 | Drone images | One per ground image, 4 by 4 m at 1.30 cm per pixel, 308 by 308 pixels |
-| Labels | Presence of eight species, four seeded natives and four invasive weeds, and an image quality level |
+| Labels | Presence of eight species, four seeded natives and four exotic weeds, and an image quality level |
 | Extent | Two sites and nine strips, each surveyed in two capture events, over four days in June 2026 |
 | Splits | 6,480 training, 1,613 test, 194 tier 2 |
 | Columns | 33 |
