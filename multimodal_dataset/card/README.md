@@ -224,7 +224,7 @@ MIT license.
 A data descriptor is in preparation. Until it is published, please cite the
 dataset.
 
-> Doherty, K., Stam, N., Salakhutdinov, P., Samsoe, E. & Casper, C. MPG Ranch Multimodal Survey: paired ground-robot and drone imagery of Montana grassland. Hugging Face (2026). https://huggingface.co/datasets/mpg-ranch/multimodal-survey
+> Doherty, K., Stam, N., Salakhutdinov, P., Samsoe, E. & Casper, C. MPG Ranch Multimodal Survey: paired ground-robot and drone imagery of Montana grassland. Hugging Face (2026). https://doi.org/10.57967/hf/12031
 
 [`CITATION.cff`](CITATION.cff) gives the same reference in machine-readable
 form. The data are released under CC BY 4.0, and this release was built from

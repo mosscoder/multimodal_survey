@@ -20,7 +20,8 @@ authors:
     affiliation: MPG Ranch
 repository: "https://github.com/mosscoder/multimodal_survey"
 url: "https://huggingface.co/datasets/mpg-ranch/multimodal-survey"
-date-released: 2026-10-23
+doi: 10.57967/hf/12031
+date-released: 2026-11-30
 keywords:
   - grassland
   - plant species classification

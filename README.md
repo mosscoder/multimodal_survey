@@ -99,15 +99,16 @@ The species and quality labels were made with the app in
 ## Status
 
 The field campaign, the labeling and the dataset build are complete. The
-dataset is private while the data descriptor is in preparation. It will become
-public, with a DOI, when the descriptor is submitted.
+dataset is public on Hugging Face with the DOI
+[10.57967/hf/12031](https://doi.org/10.57967/hf/12031). A data descriptor is in
+preparation.
 
 ## How to cite
 
 A data descriptor is in preparation. Until it is published, please cite the
 dataset.
 
-> Doherty, K., Stam, N., Salakhutdinov, P., Samsoe, E. & Casper, C. MPG Ranch Multimodal Survey: paired ground-robot and drone imagery of Montana grassland. Hugging Face (2026). https://huggingface.co/datasets/mpg-ranch/multimodal-survey
+> Doherty, K., Stam, N., Salakhutdinov, P., Samsoe, E. & Casper, C. MPG Ranch Multimodal Survey: paired ground-robot and drone imagery of Montana grassland. Hugging Face (2026). https://doi.org/10.57967/hf/12031
 
 ## License
 
