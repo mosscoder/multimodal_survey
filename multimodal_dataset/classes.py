@@ -18,7 +18,7 @@ GROUPS = [
         "Lupinus sericeus",          # silky lupine
         "Balsamorhiza sagittata",    # arrowleaf balsamroot
         "Gaillardia aristata",       # blanketflower
-        "Achillea millefolium",      # common yarrow
+        "Achillea millefolium",      # western yarrow
     ]),
     ("Weeds", [
         "Euphorbia virgata",         # leafy spurge
